@@ -2,9 +2,13 @@
 
 Upload your notes, syllabus or textbooks as PDFs and ask questions about them. The app answers **only from your documents** and shows the **file name and page number** for every answer, so you can check the source.
 
-**🔗 Live demo:** `PASTE-YOUR-STREAMLIT-LINK-HERE`
+**🔗 Live demo:** [study-rag-87bkhwscjb3znu7ggvuw47.streamlit.app](https://study-rag-87bkhwscjb3znu7ggvuw47.streamlit.app)  
+**💻 Source code:** [github.com/ankit4054/study-rag](https://github.com/ankit4054/study-rag)
 
-![Chat with sources](docs/chat.png)
+## Screenshots
+| Login | Chat history and answers with sources |
+|---|---|
+| ![Login page](docs/login.png) | ![Chat with sources](docs/chat.png) |
 
 ## Features
 - **Multi-PDF support:** upload several PDFs and ask across all of them, or choose a single file to search.
@@ -49,7 +53,7 @@ I tested how chunk size affects answer quality on one technical PDF (`N` questio
 
 ## Run it locally
 ```bash
-git clone https://github.com/YOUR-USERNAME/study-rag.git
+git clone https://github.com/ankit4054/study-rag.git
 cd study-rag
 python -m venv venv
 venv\Scripts\activate          # Windows  (Mac/Linux: source venv/bin/activate)
@@ -91,4 +95,4 @@ evaluate.py             Chunk-size experiment script
 
 ## Author
 **Ankit Choudhary**, B.E. in Artificial Intelligence & Data Science, MBM University, Jodhpur
-[LinkedIn](PASTE-LINK) · [GitHub](PASTE-LINK)
+[LinkedIn](PASTE-LINK) · [GitHub](https://github.com/ankit4054)
