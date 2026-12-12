@@ -93,5 +93,3 @@ evaluate.py             Chunk-size experiment script
 - Persistent vector store and a hosted database
 - OCR for scanned PDFs, and a quiz generator
 
-## Author
-**Ankit Choudhary**, B.E. in Artificial Intelligence & Data Science, MBM University, Jodhpur
