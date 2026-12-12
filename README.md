@@ -8,7 +8,7 @@ Upload your notes, syllabus or textbooks as PDFs and ask questions about them. T
 ## Screenshots
 | Login | Chat history and answers with sources |
 |---|---|
-| ![Login page](docs/login.png) | ![Chat with sources](docs/chat.png) |
+| ![Login page](screenshot/login.png) | ![Chat with sources](screenshot/chat.png) |
 
 ## Features
 - **Multi-PDF support:** upload several PDFs and ask across all of them, or choose a single file to search.
