@@ -95,4 +95,3 @@ evaluate.py             Chunk-size experiment script
 
 ## Author
 **Ankit Choudhary**, B.E. in Artificial Intelligence & Data Science, MBM University, Jodhpur
-[LinkedIn](PASTE-LINK) · [GitHub](https://github.com/ankit4054)
